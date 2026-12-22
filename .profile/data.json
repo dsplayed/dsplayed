@@ -1,0 +1,227 @@
+{
+ "key": "42f565f3",
+ "stars": 3,
+ "contributions": 40,
+ "repos": 8,
+ "followers": 0,
+ "languages": [
+  [
+   "HTML",
+   701413
+  ],
+  [
+   "Python",
+   475916
+  ],
+  [
+   "JavaScript",
+   460985
+  ],
+  [
+   "TypeScript",
+   344655
+  ],
+  [
+   "CSS",
+   78373
+  ],
+  [
+   "Lua",
+   11
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 22,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "aipass-proxy",
+   "url": "https://github.com/dsplayed/aipass-proxy",
+   "text": "OpenAI-compatible proxy for the TH-AI Passport chat. Google login, tool calling, config-driven. For educational use.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": [
+    "ai",
+    "aipass",
+    "api",
+    "api-proxy",
+    "cli",
+    "nodejs",
+    "openai",
+    "proxy",
+    "python",
+    "selenium"
+   ]
+  },
+  {
+   "name": "dsplayed",
+   "url": "https://github.com/dsplayed/dsplayed",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "crest",
+   "url": "https://github.com/dsplayed/crest",
+   "text": "Crest is a modern, open-source student management platform designed for self-hosting. A privacy-focused, flexible alternative to commercial tools like Student Care and School Bright, it simplifies attendance, grading, and school administration for educational institutions.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "management",
+    "postgresql",
+    "school",
+    "self-hosted",
+    "source-available",
+    "student"
+   ]
+  },
+  {
+   "name": "signbox",
+   "url": "https://github.com/dsplayed/signbox",
+   "text": "sign ipa files. no ads, no account. a tiny express server that re-signs ipas with your own certs.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "charlyn",
+   "url": "https://github.com/dsplayed/charlyn",
+   "text": "an ai agent for the terminal and discord. browses, edits files, runs code, remembers stuff. runs locally.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "animage",
+   "url": "https://github.com/dsplayed/animage",
+   "text": "an anime platform. streaming, manga, and watch parties. a python proxy in front of a bunch of upstream apis.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "mage",
+   "url": "https://github.com/dsplayed/mage",
+   "text": "a link-in-bio app. username pages for your links and socials. make your presence magical.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "dspl.me",
+   "url": "https://github.com/dsplayed/dspl.me",
+   "text": "my personal site :D",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}

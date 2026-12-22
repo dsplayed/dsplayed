@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/dsplayed/aipass-proxy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aipass-proxy-dark.svg"><img src="assets/project-aipass-proxy-light.svg" width="49%" alt="aipass-proxy"></picture></a>&nbsp;<a href="https://github.com/dsplayed/crest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-crest-dark.svg"><img src="assets/project-crest-light.svg" width="49%" alt="crest"></picture></a>
-
-<a href="https://github.com/dsplayed/dspl.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dspl-me-dark.svg"><img src="assets/project-dspl-me-light.svg" width="49%" alt="dspl.me"></picture></a>&nbsp;<a href="https://github.com/dsplayed/charlyn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-charlyn-dark.svg"><img src="assets/project-charlyn-light.svg" width="49%" alt="charlyn"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
